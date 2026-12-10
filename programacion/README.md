@@ -1,5 +1,5 @@
-## Lenguage de marcas
-Apredizaje de el lenguage de programacion de ***JAV***
+## Programacion
+Apredizaje de el lenguage de programacion de ***JAVA***
 
 Docente: **RAUL MARTINEZ SALVADOR**
 
