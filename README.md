@@ -41,3 +41,14 @@ esto es un <sup>superindice</sup>
 >Cuidado
 
 
+# Clone this repository
+
+# Go into the repository
+
+# Install dependencies
+
+# Run the app
+
+
+
+
