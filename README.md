@@ -42,13 +42,16 @@ esto es un <sup>superindice</sup>
 
 
 # Clone this repository
+$ git clone https://github.com/panzi24/ies-fausti-barbera-dam.git
 
 # Go into the repository
+$ cd ies-fausti-barbera-dam
 
 # Install dependencies
+$ npm install
 
 # Run the app
-
+$ npm start
 
 
 
