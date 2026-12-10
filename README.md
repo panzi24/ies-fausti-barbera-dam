@@ -41,17 +41,25 @@ esto es un <sup>superindice</sup>
 >Cuidado
 
 
-# Clone this repository
-$ git clone https://github.com/panzi24/ies-fausti-barbera-dam.git
+### Clone this repository
+```bash
+git clone https://github.com/panzi24/ies-fausti-barbera-dam.git
+```
 
-# Go into the repository
-$ cd ies-fausti-barbera-dam
+### Go into the repository
+```bash
+cd ies-fausti-barbera-dam
+```
 
-# Install dependencies
-$ npm install
+### Install dependencies
+```bash
+npm install
+```
 
-# Run the app
-$ npm start
+### Run the app
+```bash
+npm start
+```
 
 
 
